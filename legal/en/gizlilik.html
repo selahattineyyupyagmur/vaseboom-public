@@ -10,7 +10,7 @@
 <main>
 <p class="lang"><a href="../tr/gizlilik.html">Türkçe</a></p>
 <h1>Privacy Policy</h1>
-<p class="meta">VaseBoom · Effective 25 November 2026</p>
+<p class="meta">VaseBoom · Effective 20 December 2026</p>
 
 <p>This policy explains what personal data is processed when you play VaseBoom, why and how, under the EU General Data Protection Regulation (GDPR) and the Turkish Personal Data Protection Law No. 6698 (KVKK).</p>
 
@@ -19,29 +19,39 @@
 
 <h2>2. In short</h2>
 <ul>
-<li>You don't need an account to play. Your progress and settings stay on your phone.</li>
+<li>You don't need an account to play. Unless you join the leaderboard, your progress and settings stay on your phone.</li>
 <li>We never ask for your name, e-mail, phone number, location, contacts or photos.</li>
-<li>The game is free and supported by Google AdMob ads: optional rewarded videos and, now and then, a full-screen ad between levels. In Europe you are asked for consent before ads are personalised. We use no analytics (tracking) software. If the game crashes, we receive a technical crash report so we can fix the fault.</li>
+<li>The game is free and supported by Google AdMob ads: optional rewarded videos and, now and then, a full-screen ad between levels. In Europe and in Türkiye you are asked for consent before ads are personalised. We use no analytics (tracking) software. If the game crashes, we receive a technical crash report so we can fix the fault.</li>
 <li>Only if you choose to join the leaderboard do your chosen nickname and game progress go to our server.</li>
 </ul>
 
 <h2>3. What data is processed</h2>
-<h3>a) Kept only on your phone</h3>
-<p>Game progress (levels, stars, gold, gems, items you own), settings (language, sound levels) and the list of players you follow. None of this is sent to us. It is removed from your phone when you delete the game.</p>
+<h3>a) Kept on your phone</h3>
+<p>Game progress (levels, stars, gold, gems, items you own), settings (language, sound levels) and the list of players you follow. Unless you join the leaderboard none of this is sent to us; if you join, only what section (b) lists is sent. It is removed from your phone when you delete the game.</p>
 
 <h3>b) If you join the leaderboard (optional)</h3>
 <ul>
 <li>the <b>name</b> you choose (public; it doesn't have to be your real name) and your <b>username</b> (unique, public),</li>
+<li>an <b>avatar</b> if you pick one (one of the game's ready-made drawings; public, holds no personal data),</li>
 <li>the highest <b>level</b> you have reached and your <b>star</b> count,</li>
 <li>the <b>slingshot</b> and <b>ball look</b> you have equipped, the <b>list</b> of slingshots and ball looks you own, and your <b>daily trophy</b>, <b>achievement</b> and <b>golden floor</b> counts (public, on your profile card),</li>
 <li>a random <b>player ID</b> (not linked to your name, your phone or any other account),</li>
 <li>when your record was created and last updated,</li>
-<li>a <b>backup</b> of your game progress, if you use the recovery code,</li>
+<li>a <b>backup</b> of your game progress (levels, stars, gold, gems, items), so you can get it back on a new phone; only your own account can read it. Your recovery code itself is never stored, only a one-way hash of it,</li>
 <li>a <b>report</b> you file about another player's name or photo (who reported whom, and when).</li>
-<li>If you choose to <b>link your account to Google</b>: your Google account ID and <b>e-mail address</b> are kept by Google's Firebase Authentication for sign-in only; they are never shown to anyone or on the leaderboard. When linking you are asked whether your Google <b>profile photo</b> may appear on the leaderboard (public); you can turn it off at any time in Settings &gt; Account.</li>
-<li>To block fake requests, Google's <b>App Check / Play Integrity</b> service checks that a request to our server comes from the genuine app installed from Google Play. Google performs this check; we only receive a valid / invalid result, never a device identifier.</li>
+<li>If you choose to <b>link your account to Google</b>: your Google account ID and <b>e-mail address</b> are kept by Google's Firebase Authentication for sign-in only; they are never shown to anyone or on the leaderboard. When you make a new profile with Google and are 16 or older, the <b>first name</b> of your Google account is suggested (your surname is never used; you can change it or pick another name). Only players 16 or older may choose to show their Google <b>profile photo</b> on the leaderboard (public); you can turn it off at any time in the profile editor or in Settings &gt; Account. Players under 16 are not offered the photo; they can pick an avatar.</li>
+<li>On iPhone and iPad you may link your account to <b>Sign in with Apple</b>: Apple gives us a random user ID and the e-mail you choose to share (a relay address with Hide My Email); used for sign-in only, kept by Firebase Authentication and never shown. Your Apple name and photo are not used.</li>
+<li>So that the one-time <b>gift</b> for linking Google or Apple can't be taken twice, a one-way <b>hash</b> (SHA-256) of that account's ID is kept; it holds no name or e-mail.</li>
+<li>To block fake requests, Google's <b>App Check</b> service checks that a request to our server comes from the genuine app (with Play Integrity on Android and Apple's App Attest on iPhone). Google and Apple perform this check; we only receive a valid / invalid result, never a device identifier.</li>
 </ul>
 <p>The server does not store who follows whom: your follow list stays on your phone.</p>
+
+<h3>b2) Friend invites (optional)</h3>
+<ul>
+<li>If you invite friends, a random <b>invite code</b> is made for your leaderboard profile, and the server pairs the code with your profile's player ID. For each profile the server keeps only <b>how many friends joined and how many were counted</b>; the names or IDs of the friends you invited are not shown to you.</li>
+<li>If you come with an invite: the code is read from Google Play's <b>install referrer</b>, or from what you type. The server keeps, with the random account ID the game gives you, <b>which code you came with</b>, the invite's step (joined / level 3 passed) and its time. Only your own account can read this record.</li>
+<li>Invites are off for players under 13.</li>
+</ul>
 
 <h3>c) Technical connections</h3>
 <p>To keep the lives timer honest, the game checks the time with Google and Cloudflare servers, and it downloads the floor music from GitHub. Your phone's IP address reaches these services and may be processed in their own logs. We have no access to those logs and do not link them to you.</p>
@@ -57,7 +67,7 @@
 </ul>
 <p>To show ads, Google processes from your phone: the <b>advertising ID</b> (Android Advertising ID), your IP address and the approximate location derived from it (country/city level), the device model, operating system, language, app information and your interactions with ads (views, clicks). This data goes straight to Google; we have no access to it and only receive total ad earnings and counts. How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
 <p><b>Ad partners (mediation):</b> through AdMob, these ad networks may also bid for an ad slot and show the ad: <a href="https://www.applovin.com/privacy/">AppLovin</a>, <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Ads</a>, <a href="https://www.facebook.com/privacy/policy/">Meta Audience Network</a> and <a href="https://liftoff.io/privacy-policy/">Liftoff (Vungle)</a>. The data above then reaches that network too and is processed under its own privacy policy. Your consent choices are passed on to these networks as well.</p>
-<p><b>Consent:</b> in the European Economic Area, the United Kingdom and Switzerland the game shows Google's consent form at first launch; if you do not allow personalised ads, only non-personalised (contextual) ads are shown. You can change your choice at any time in <b>Settings &gt; About &gt; Ad preferences</b>. In every country you can delete or reset your advertising ID in your phone's <b>Settings &gt; Google &gt; Ads</b>.</p>
+<p><b>Consent:</b> in the European Economic Area, the United Kingdom and Switzerland the game shows Google's consent form at first launch; if you do not allow personalised ads, only non-personalised (contextual) ads are shown. In Türkiye, from version 1.0.7, the game asks the same question itself (once, from age 16): if you say yes, ads may be chosen by your interests; if you say no, or have not answered yet, only non-personalised ads are requested. On the iPhone, Apple's tracking permission is used instead. Your answer does not change the game or the rewards and is kept only on your phone. You can change your choice at any time in <b>Settings &gt; About &gt; Ad preferences</b>. In every country you can delete or reset your advertising ID in your phone's <b>Settings &gt; Google &gt; Ads</b>.</p>
 
 <h2>4. Purposes and legal bases</h2>
 <ul>
@@ -70,16 +80,22 @@
 <p>Your leaderboard, backup and crash data is never used for marketing, advertising or profiling, and we never sell any of your data. Ad data is processed by Google only, as described in section 3(e).</p>
 
 <h2>5. Processors and transfers</h2>
-<p>Leaderboard data is stored with Google LLC's Firebase service (servers in the European Union), crash reports with Google's Firebase Crashlytics, and ads are served by Google's AdMob and, through it, the ad partners named above; the music is served by GitHub (GitHub Inc.) and the time check by Google and Cloudflare. As these providers are located abroad, transfers rely on appropriate safeguards such as standard contractual clauses. Your data is shared with no one else, except where the law requires it.</p>
+<p>Leaderboard data is stored with Google LLC's Firebase service (servers in the European Union), crash reports with Google's Firebase Crashlytics, and ads are served by Google's AdMob and, through it, the ad partners named above; the music is served by GitHub (GitHub Inc.) and the time check by Google and Cloudflare. These providers' servers may be outside your country, so when you use these features the data listed above is processed abroad. Google protects it under the <a href="https://firebase.google.com/terms/data-processing-terms">data processing and security terms</a> it publishes for Firebase. Your data is shared with no one else, except where the law requires it.</p>
 
 <h2>6. Retention</h2>
-<p>Your leaderboard record is kept until you delete it, or until it has not been updated for 24 months. Reports are kept for at most 6 months. When you choose "Delete my account" in the game, every record of yours on the server (name, username, progress, backup) is deleted; if your account is linked to Google, that link and your e-mail address are deleted from the sign-in records too. The progress on your phone stays.</p>
+<p>Your leaderboard record is kept until you delete it, or until it has not been updated for 24 months. Reports are kept for at most 6 months. When you choose "Delete my account" in the game, your profile, username, progress backup, item list, invite code and invite records are deleted, and so is your sign-in record (with your e-mail address, if linked to Google or Apple). Only two records remain: the one-way hash of the one-time gift, to prevent abuse, and reports you filed (6 months at most). The progress on your phone stays.</p>
 
 <h2 id="rights">7. Your rights</h2>
 <p>You have the right to access, rectify and erase your data, to restrict or object to its processing, to data portability, and to lodge a complaint with a supervisory authority (in Türkiye, the Personal Data Protection Authority). You can delete your data yourself in the game or write to <a href="mailto:seyaventure@gmail.com">seyaventure@gmail.com</a>; we answer within 30 days.</p>
 
 <h2>8. Children</h2>
-<p>The game is not directed at children under 13, and its ads are not marked as directed at children. If you are under 13, please don't join the leaderboard. If a child's data has reached us, it is deleted at once at a parent's request.</p>
+<p>The game is not directed at children under 13. At first launch the game asks for your <b>year of birth</b>; it <b>stays on your phone</b>, is never sent to us, and is used only to set the game up for your age:</p>
+<ul>
+<li><b>Under 13</b>, the game runs in "child mode": ads are tagged to Google as <b>child-directed</b> (no personalised ads and no tracking by advertising ID; only ads rated "G", for general audiences), and the leaderboard, public names, Google sign-in and friend invites are off; the game does not connect to our leaderboard server and sends no player data to it.</li>
+<li><b>Under 16</b>, ads are tagged to Google as <b>under the age of consent</b> and no personalised ads are shown.</li>
+<li>For everyone, ads are rated "T" (Teen) at most.</li>
+</ul>
+<p>If a child's data has reached us, it is deleted at once at a parent's request.</p>
 
 <h2>9. Usernames</h2>
 <p>Names and usernames are public. Swearing, insults, hate speech and names that impersonate someone else are not allowed; names reported by players may be hidden and removed. We advise you not to use your real name or contact details as your name.</p>

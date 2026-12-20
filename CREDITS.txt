@@ -1,5 +1,5 @@
 Music: every piece below with its artist and licence (CC0 1.0, or Creative Commons
-Attribution: every CC BY artist is named in the game, About > Licences). Built by tool/build_music.py.
+Attribution: every CC BY artist is named in the game, Bilgi > Müzik). Built by tool/build_music.py.
 
 file	title	artist	licence	source
 lobby.ogg	Sunset on the beach	Komiku	CC0 1.0	https://archive.org/details/Komiku-Poupis_incredible_adventures
@@ -55,3 +55,53 @@ floor_46.ogg	Pekin-Univ-Orchestra-4.wav	xserra (freesound.org)	CC BY 4.0 (https:
 floor_47.ogg	220605_1945_FR_OneManBand.wav	kevp888 (freesound.org)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://freesound.org/s/637068/
 floor_48.ogg	The Eight Peasants	surrey_film (freesound.org)	CC0 1.0 (public domain)	https://freesound.org/s/162236/
 floor_49.ogg	Zither.wav	juskiddink (freesound.org)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://freesound.org/s/78658/
+floor_50.ogg	Deliberate Thought	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100261
+floor_51.ogg	Frozen Star	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100356
+floor_52.ogg	Dreamy Flashback	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100532
+floor_53.ogg	Frost Waltz	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100516
+floor_54.ogg	Night Cave	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100446
+floor_55.ogg	Neon Laser Horizon	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2000023
+floor_56.ogg	Newer Wave	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2000024
+floor_57.ogg	Bit Shift	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600045
+floor_58.ogg	Laser Groove	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700017
+floor_59.ogg	Chill Wave	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600048
+floor_60.ogg	Moonlight Beach	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2000005
+floor_61.ogg	Jellyfish in Space	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500030
+floor_62.ogg	Brittle Rille	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200047
+floor_63.ogg	Hypnothis	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100634
+floor_64.ogg	Ether Vox	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2000022
+floor_65.ogg	Doobly Doo	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700013
+floor_66.ogg	Cloud Dancer	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300007
+floor_67.ogg	Ascending the Vale	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600064
+floor_68.ogg	Airship Serenity	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600046
+floor_69.ogg	Infinite Perspective	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500024
+floor_70.ogg	Silver Flame	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700058
+floor_71.ogg	River Fire	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700055
+floor_72.ogg	Accralate	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100341
+floor_73.ogg	Slow Heat	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100835
+floor_74.ogg	Zanzibar	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500006
+floor_75.ogg	Dream Catcher	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1800019
+floor_76.ogg	Kawai Kitsune	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500059
+floor_77.ogg	Soaring	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600040
+floor_78.ogg	Senbazuru	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100821
+floor_79.ogg	Numinous Shine	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100129
+floor_80.ogg	Derp Nugget	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1800013
+floor_81.ogg	Klockworx	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100392
+floor_82.ogg	Winter Reflections	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100580
+floor_83.ogg	Late Night Radio	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2100003
+floor_84.ogg	Odyssey	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500012
+floor_85.ogg	Willow and the Light	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100591
+floor_86.ogg	Spirit of the Girl	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700057
+floor_87.ogg	Living Voyage	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100594
+floor_88.ogg	Truth in the Stones	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700059
+floor_89.ogg	For Originz	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100700
+floor_90.ogg	Cipher	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100844
+floor_91.ogg	Voxel Revolution	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2000025
+floor_92.ogg	Impact Moderato	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100618
+floor_93.ogg	Broken Reality	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400010
+floor_94.ogg	Limit 70	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900042
+floor_95.ogg	Mesmerizing Galaxy	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300011
+floor_96.ogg	Space 1990-B	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200109
+floor_97.ogg	Universal	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500035
+floor_98.ogg	Destiny Day	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500008
+floor_99.ogg	Equatorial Complex	Kevin MacLeod (incompetech.com)	CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)	https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300008
